@@ -159,6 +159,9 @@ preprints:
     title: "Controllability of Stochastic Evolution Equations via Samplewise Deterministic Controllability of Random-Coefficient Evolution Equations"
     blog: "samplewise-stochastic-controllability"
     status: "Preprint"
+    links:
+      - label: ArXiv
+        url: "https://arxiv.org/abs/2611.35354"
 
   - authors: "Q. Lü, **Y. Wang**"
     title: "A Transfer Principle for Elliptic Carleman Estimates: Application to Discrete Calderón Stability"
