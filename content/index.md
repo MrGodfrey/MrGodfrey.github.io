@@ -188,6 +188,8 @@ preprints:
     links:
       - label: ArXiv
         url: "https://arxiv.org/abs/2610.02983"
+      - label: Lean
+        url: "https://github.com/MrGodfrey/LeanTransferDiscreteCarleman"
     blog: "continuous-to-discrete-carleman"
     updated_pdf: "/files/continuous-to-discrete-carleman-updated.pdf"
 
