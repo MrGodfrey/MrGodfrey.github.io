@@ -6,13 +6,20 @@
     {{ icon("article" if link.label == "ArXiv" else "description", "text-[14px]") }} [{{ link.label }}]
   </a>
   {% endfor %}
-  {% if paper.blog_url %}
+  {% if paper.pdf %}
+  <a class="publication-link" href="{{ paper.pdf }}" target="_blank" rel="noopener">
+    {{ icon("description", "text-[14px]") }} [PDF]
+  </a>
+  {% endif %}{% if paper.blog_url %}
   <a class="publication-link" href="{{ paper.blog_url }}">
     {{ icon("auto_stories", "text-[14px]") }} [Blog]
   </a>
   {% endif %}{% if paper.updated_pdf %}
   <a class="publication-link" href="{{ paper.updated_pdf }}" download title="Download the latest corrected version">
     {{ icon("description", "text-[14px]") }} [Updated]
+  </a>{% endif %}{% if paper.tex %}
+  <a class="publication-link" href="{{ paper.tex }}" download title="Download LaTeX source files (ZIP)">
+    {{ icon("description", "text-[14px]") }} [TEX]
   </a>{% endif %}
 </div>
 {%- endmacro %}

@@ -51,6 +51,7 @@ articles:
   - authors: "Z. Li, Q. Lü, **Y. Wang**, H. Yang"
     title: "Exact controllability for stochastic first-order multi-dimensional hyperbolic systems"
     blog: "stochastic-hyperbolic-boundary-control"
+    tex: "/files/tex/stochastic-hyperbolic-boundary-control.zip"
     updated_pdf: "/files/stochastic-hyperbolic-boundary-control-updated.pdf?v=1ccb53ad"
     journal: "SIAM J. Control Optim."
     info: "Accepted"
@@ -61,6 +62,7 @@ articles:
   - authors: "**Y. Wang**, Q. Zhao"
     title: "The ϕ-null controllability for stochastic fourth order semi-discrete parabolic equations"
     blog: "fourth-order-semidiscrete-control"
+    tex: "/files/tex/fourth-order-semidiscrete-control.zip"
     updated_pdf: "/files/fourth-order-semidiscrete-control-updated.pdf"
     journal: "Appl. Math. Optim."
     info: "95 (2027), Paper No. 3"
@@ -82,6 +84,7 @@ articles:
   - authors: "Q. Lü, **Y. Wang**"
     title: "An Inverse Source Problem for Semilinear Stochastic Hyperbolic Equations"
     blog: "semilinear-stochastic-wave-inverse-source"
+    tex: "/files/tex/semilinear-stochastic-wave-inverse-source.zip"
     updated_pdf: "/files/semilinear-stochastic-wave-inverse-source-updated.pdf"
     journal: "Inverse Problems"
     info: "41(11) (2025), 115014"
@@ -94,6 +97,7 @@ articles:
   - authors: "**Y. Wang**, Q. Zhao"
     title: "The ϕ-null controllability for semi-discrete stochastic semilinear parabolic equations"
     blog: "semilinear-semidiscrete-control"
+    tex: "/files/tex/semilinear-semidiscrete-control.zip"
     updated_pdf: "/files/semilinear-semidiscrete-control-updated.pdf"
     journal: "ESAIM Control Optim. Calc. Var."
     info: "31 (2025), Paper No. 98"
@@ -106,6 +110,7 @@ articles:
   - authors: "Q. Lü, **Y. Wang**"
     title: "Exact controllability for a refined stochastic plate equation"
     blog: "refined-stochastic-plate"
+    tex: "/files/tex/refined-stochastic-plate.zip"
     updated_pdf: "/files/refined-stochastic-plate-updated.pdf"
     journal: "Chinese Ann. Math. Ser. B"
     info: "46(3) (2025), 415–442"
@@ -118,6 +123,7 @@ articles:
   - authors: "F. Dou, P. Lü, **Y. Wang**"
     title: "Stability and regularization for ill-posed Cauchy problem of a stochastic parabolic differential equation"
     blog: "stochastic-parabolic-cauchy"
+    tex: "/files/tex/stochastic-parabolic-cauchy.zip"
     updated_pdf: "/files/stochastic-parabolic-cauchy-updated.pdf"
     journal: "Inverse Problems"
     info: "40(11) (2024), 115005"
@@ -130,6 +136,7 @@ articles:
   - authors: "**Y. Wang**"
     title: "Null controllability for stochastic coupled systems of fourth order parabolic equations"
     blog: "coupled-fourth-order-one-control"
+    tex: "/files/tex/coupled-fourth-order-one-control.zip"
     updated_pdf: "/files/coupled-fourth-order-one-control-updated.pdf"
     journal: "J. Math. Anal. Appl."
     info: "538 (2024), 128426"
@@ -142,6 +149,7 @@ articles:
   - authors: "Q. Lü, **Y. Wang**"
     title: "Null controllability for fourth order stochastic parabolic equations"
     blog: "fourth-order-stochastic-null-control"
+    tex: "/files/tex/fourth-order-stochastic-null-control.zip"
     updated_pdf: "/files/fourth-order-stochastic-null-control-updated.pdf"
     journal: "SIAM J. Control Optim."
     info: "60 (2022), 1563–1590"
@@ -158,6 +166,7 @@ preprints:
   - authors: "Q. Lü, **Y. Wang**"
     title: "Controllability of Stochastic Evolution Equations via Samplewise Deterministic Controllability of Random-Coefficient Evolution Equations"
     blog: "samplewise-stochastic-controllability"
+    tex: "/files/tex/samplewise-stochastic-controllability.zip"
     status: "Preprint"
     links:
       - label: ArXiv
@@ -166,6 +175,7 @@ preprints:
   - authors: "Q. Lü, **Y. Wang**"
     title: "A Transfer Principle for Elliptic Carleman Estimates: Application to Discrete Calderón Stability"
     blog: "elliptic-transfer-calderon"
+    tex: "/files/tex/elliptic-transfer-calderon.zip"
     status: "Preprint"
     links:
       - label: ArXiv
@@ -174,6 +184,7 @@ preprints:
   - authors: "Q. Lü, **Y. Wang**"
     title: "A Unified Kalman-Type Classification of Controllability for Linear Stochastic Systems"
     blog: "kalman-type-stochastic-controllability"
+    tex: "/files/tex/kalman-type-stochastic-controllability.zip"
     updated_pdf: "/files/kalman-type-stochastic-controllability-updated.pdf?v=f1860832"
     status: "Submitted"
     links:
@@ -191,6 +202,7 @@ preprints:
       - label: Lean
         url: "https://github.com/MrGodfrey/LeanTransferDiscreteCarleman"
     blog: "continuous-to-discrete-carleman"
+    tex: "/files/tex/continuous-to-discrete-carleman.zip"
     updated_pdf: "/files/continuous-to-discrete-carleman-updated.pdf"
 
   - authors: "Q. Lü, **Y. Wang**"
@@ -200,11 +212,13 @@ preprints:
       - label: ArXiv
         url: "https://arxiv.org/abs/2609.28937"
     blog: "null-controllability-analytic-noise"
+    tex: "/files/tex/null-controllability-analytic-noise.zip"
     updated_pdf: "/files/null-controllability-analytic-noise-updated.pdf"
 
   - authors: "Q. Lü, **Y. Wang**"
     title: "Stability Estimates for the Inverse Recovery of Drift and Diffusion Point Sources in Stochastic Parabolic Equations"
     blog: "stochastic-drift-diffusion-point-sources"
+    tex: "/files/tex/stochastic-drift-diffusion-point-sources.zip"
     updated_pdf: "/files/stochastic-drift-diffusion-point-sources-updated.pdf"
     status: "Submitted"
     links:
@@ -214,6 +228,7 @@ preprints:
   - authors: "C. An, **Y. Wang**, Q. Ye, Z. Zhang, Q. Zhuang"
     title: "Carleman Estimates for Wave Equations on the Half-Line: AI-Assisted Weights and Applications"
     blog: "half-line-wave-ai-assisted-weights"
+    tex: "/files/tex/half-line-wave-ai-assisted-weights.zip"
     updated_pdf: "/files/half-line-wave-ai-assisted-weights-updated.pdf"
     status: "Submitted"
     links:
@@ -223,6 +238,7 @@ preprints:
   - authors: "Y. Li, Q. Lü, M. Qian, **Y. Wang**"
     title: "A Geometric Inverse Source Problem for Stochastic Parabolic Equations"
     blog: "geometric-stochastic-inverse-sources"
+    tex: "/files/tex/geometric-stochastic-inverse-sources.zip"
     updated_pdf: "/files/geometric-stochastic-inverse-sources-updated.pdf"
     status: "Submitted"
     links:
