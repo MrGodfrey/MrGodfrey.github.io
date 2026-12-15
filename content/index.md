@@ -163,6 +163,16 @@ articles:
 # Publications — Preprints
 # ============================================================
 preprints:
+  - authors: "J. Liao, Q. Lü, **Y. Wang**, P. Zhang"
+    title: "Small time global controllability of Navier-Stokes equations"
+    blog: "navier-stokes-dirichlet-control"
+    pdf: "/files/navier-stokes-dirichlet-control.pdf"
+    tex: "/files/tex/navier-stokes-dirichlet-control.zip"
+    status: "Preprint"
+    links:
+      - label: Lean
+        url: "https://github.com/MrGodfrey/NavierStokesDirichletControl"
+
   - authors: "Q. Lü, **Y. Wang**"
     title: "Controllability of Stochastic Evolution Equations via Samplewise Deterministic Controllability of Random-Coefficient Evolution Equations"
     blog: "samplewise-stochastic-controllability"

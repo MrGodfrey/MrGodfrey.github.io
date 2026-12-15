@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Can One Scalar Control Steer a Fluid? - Yu Wang</title>
+<meta name="author" content="Yu Wang">
+<link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/noto-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/site.css">
+<script defer src="/assets/math-config.js"></script>
+<script defer src="/assets/vendor/mathjax/tex-chtml.js"></script>
+
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fbf9f8]/80 backdrop-blur-xl border-b border-outline-variant/10">
+  <div class="flex justify-between items-center px-6 md:px-12 py-5 max-w-7xl mx-auto">
+    <a href="/" class="text-2xl font-headline italic font-bold text-primary tracking-tight">Academic Portfolio</a>
+    <div class="hidden lg:flex items-center gap-8">
+      
+      <a class="font-headline font-bold text-on-surface/70 hover:text-primary transition-all duration-300 text-lg text-primary border-b-2 border-primary pb-1" href="/#Publications">Publications</a>
+      
+      <a class="font-headline font-bold text-on-surface/70 hover:text-primary transition-all duration-300 text-lg" href="/#Grants">Grants</a>
+      
+      <a class="font-headline font-bold text-on-surface/70 hover:text-primary transition-all duration-300 text-lg" href="/#Service">Service</a>
+      
+      <a class="font-headline font-bold text-on-surface/70 hover:text-primary transition-all duration-300 text-lg" href="/#Courses">Teaching</a>
+      
+      <a class="font-headline font-bold text-on-surface/70 hover:text-primary transition-all duration-300 text-lg" href="/blogs/">Blog</a>
+      
+    </div>
+    <button aria-label="Toggle navigation" class="p-2 text-primary lg:hidden" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+      <svg aria-hidden="true" class="inline-block h-[1em] w-[1em] shrink-0 " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
+  </div>
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="hidden lg:hidden px-6 pb-4 border-t border-outline-variant/10 bg-surface/95 backdrop-blur-xl">
+    
+    <a class="block py-3 font-headline font-bold text-on-surface/70 hover:text-primary" href="/#Publications">Publications</a>
+    
+    <a class="block py-3 font-headline font-bold text-on-surface/70 hover:text-primary" href="/#Grants">Grants</a>
+    
+    <a class="block py-3 font-headline font-bold text-on-surface/70 hover:text-primary" href="/#Service">Service</a>
+    
+    <a class="block py-3 font-headline font-bold text-on-surface/70 hover:text-primary" href="/#Courses">Teaching</a>
+    
+    <a class="block py-3 font-headline font-bold text-on-surface/70 hover:text-primary" href="/blogs/">Blog</a>
+    
+  </div>
+</nav>
+
+<main class="pt-28 pb-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="flex flex-col lg:flex-row gap-12">
+    
+
+    <!-- Main Content Area -->
+    <div id="main-content" class="flex-1 min-w-0">
+      
+<article class="paper-reading mx-auto max-w-3xl">
+  <a href="/#paper-navier-stokes-dirichlet-control" class="mb-8 inline-flex items-center gap-2 text-sm text-on-surface-variant hover:text-primary">
+    <svg aria-hidden="true" class="inline-block h-[1em] w-[1em] shrink-0 " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18.75 12H5.25" />
+  <path d="m11.25 6.75-5.25 5.25 5.25 5.25" /></svg> Back to Publications
+  </a>
+  <header class="mb-7">
+    <p class="font-label text-xs uppercase tracking-[0.2rem] text-on-tertiary-container font-bold mb-4">Paper Notes</p>
+    <h1 class="font-headline text-2xl sm:text-3xl lg:text-4xl font-bold text-primary leading-snug mb-5">Can One Scalar Control Steer a Fluid?</h1>
+    <p class="text-sm text-on-surface-variant mb-4">J. Liao, Q. Lü, <strong>Y. Wang</strong>, P. Zhang</p>
+    <div class="flex flex-wrap gap-4 items-center">
+  
+  <a class="publication-link" href="https://github.com/MrGodfrey/NavierStokesDirichletControl" target="_blank" rel="noopener">
+    <svg aria-hidden="true" class="inline-block h-[1em] w-[1em] shrink-0 text-[14px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.25 3.75h6l3 3v13.5H8.25a1.5 1.5 0 0 1-1.5-1.5V5.25a1.5 1.5 0 0 1 1.5-1.5Z" />
+  <path d="M14.25 3.75v3h3" />
+  <path d="M9.75 11.25h4.5M9.75 14.25h4.5M9.75 17.25h3" /></svg> [Lean]
+  </a>
+  
+  
+  <a class="publication-link" href="/files/navier-stokes-dirichlet-control.pdf" target="_blank" rel="noopener">
+    <svg aria-hidden="true" class="inline-block h-[1em] w-[1em] shrink-0 text-[14px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.25 3.75h6l3 3v13.5H8.25a1.5 1.5 0 0 1-1.5-1.5V5.25a1.5 1.5 0 0 1 1.5-1.5Z" />
+  <path d="M14.25 3.75v3h3" />
+  <path d="M9.75 11.25h4.5M9.75 14.25h4.5M9.75 17.25h3" /></svg> [PDF]
+  </a>
+  
+  <a class="publication-link" href="/files/tex/navier-stokes-dirichlet-control.zip" download title="Download LaTeX source files (ZIP)">
+    <svg aria-hidden="true" class="inline-block h-[1em] w-[1em] shrink-0 text-[14px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.25 3.75h6l3 3v13.5H8.25a1.5 1.5 0 0 1-1.5-1.5V5.25a1.5 1.5 0 0 1 1.5-1.5Z" />
+  <path d="M14.25 3.75v3h3" />
+  <path d="M9.75 11.25h4.5M9.75 14.25h4.5M9.75 17.25h3" /></svg> [TEX]
+  </a>
+</div>
+  </header>
+
+<figure class="mb-10">
+  <img src="/assets/generated/covers/navier-stokes-dirichlet-control-832f0452be-1600.webp?v=2c3dd90b7043" srcset="/assets/generated/covers/navier-stokes-dirichlet-control-832f0452be-480.webp?v=2edf006caad2 480w, /assets/generated/covers/navier-stokes-dirichlet-control-832f0452be-960.webp?v=e7376fa6c527 960w, /assets/generated/covers/navier-stokes-dirichlet-control-832f0452be-1600.webp?v=2c3dd90b7043 1600w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 816px) calc(100vw - 48px), 768px" alt="Two ribbons of fine blue and teal lines curl into different eddies, meet at a copper point, and continue along a single path." width="1600" height="667" class="block w-full h-auto rounded-xl" decoding="async" fetchpriority="high">
+
+</figure>
+
+
+  <div class="paper-prose"><p>Imagine watching two films of a fluid in the same vessel. In the first, the fluid evolves freely. In the second, it starts with a completely different velocity field, and you can pump fluid in and out through a small patch of the wall. Pick a time in the first film. Can you arrange for the two films to agree from that frame onward, even if you pick a frame very close to the beginning?</p>
+<p>There is a catch. The pump can move fluid only perpendicular to the wall. You cannot drag it sideways.</p>
+<p>In joint work with Jiajiang Liao, Qi Lü and Ping Zhang, we prove that the answer is yes for the incompressible Navier–Stokes equations in smooth bounded domains in two and three dimensions. In the picture above, each point on a curve stands for a whole velocity field. The copper dot marks the moment the two flows agree.</p>
+<h2>What one scalar can do</h2>
+<p>Write <span class="arithmatex">\(\bar u\)</span> for a prescribed free Leray–Hopf solution on <span class="arithmatex">\([0,T]\)</span>. Given any <span class="arithmatex">\(0&lt;\tau&lt;T\)</span> and any admissible initial velocity of finite energy, we construct a controlled solution satisfying</p>
+<div class="arithmatex">\[
+u(t,\cdot)=\bar u(t,\cdot)
+\qquad\text{for every } t\in[\tau,T].
+\]</div>
+<p>There are two ways to do it. At the wall we prescribe <span class="arithmatex">\(u=g(t,x)\,\mathbf n(x)\)</span> on any nonempty open patch, with zero net flux and no slip elsewhere. Alternatively, we keep the whole wall fixed and apply a force <span class="arithmatex">\(f=\zeta(t,x)e\)</span> inside any nonempty open region. We can choose the unit vector <span class="arithmatex">\(e\)</span> in advance, even in three dimensions.</p>
+<p>“One scalar” means that the strength can vary with position and time. On the patch, for example, one part can draw fluid in while another lets it out. The direction at each point is fixed. And “arbitrarily short” places no uniform bound on the strength of the control as the available time shrinks.</p>
+<h2>A round trip that changes the flow</h2>
+<p>First give ourselves a force with every component available inside a small region. How can we correct an error far outside that region?</p>
+<p>The return method reverses the question. We construct an auxiliary flow that carries each part of the error through the control region in turn. Think of a small patch of initial data outlined in ink. When the patch passes through the region, we can cancel the part of the discrepancy travelling with it. At the end of the trip the auxiliary flow map is the identity. The ink outline would be back where it started, but the error it carried has been corrected.</p>
+<p>For the wall problem we first enlarge the vessel across the chosen patch and put the force in the added space. Restricting the resulting flow to the original vessel gives a velocity on the patch. It generally has a sideways component. This brings us back to the pump.</p>
+<h2>How a normal motion produces a sideways effect</h2>
+<p>Try moving a pattern of suction and injection along the wall. Each opening pumps straight in or out, while the pattern itself travels sideways. A thin layer of fluid next to the wall responds to the rapid oscillations.</p>
+<p>The key calculation starts with a familiar observation. Over a period, <span class="arithmatex">\(\cos s\)</span> averages to zero, but <span class="arithmatex">\(\cos^2 s\)</span> averages to <span class="arithmatex">\(1/2\)</span>. The convection term in Navier–Stokes multiplies a velocity by a velocity gradient. In the thin layer, one such product takes the form</p>
+<div class="arithmatex">\[
+u_{\mathrm{normal}}\,\partial_{\mathbf n}u_{\mathrm{tangential}}.
+\]</div>
+<p>Both factors can oscillate with zero mean and still have a nonzero mean product. Reversing the direction in which the pattern travels lets us reverse the tangential effect. Section 15 uses this freedom to approximate the missing tangential motion in the outer flow while keeping the actual wall velocity purely normal.</p>
+<p>The interior problem has its own obstruction. Imagine pushing vertically in a vessel symmetric about a vertical axis. How do you supply torque around that axis? The leading averaged stress in our construction gives zero torque there. In Section 12 the first boundary-layer correction supplies torque of either sign. A term that looks small is the first one that can do the job.</p>
+<h2>When the two films become one</h2>
+<p>A very small discrepancy would still leave two different films. To remove it we correct the flow on successively shorter time intervals. After each correction we let the fluid evolve freely for a while. An estimate using the adjoint equation shows how much error remains after that wait. The error falls fast enough to compensate for the rising cost of control on shorter intervals.</p>
+<p>For the interior force, the corrections fit together into one smooth scalar control supported strictly before <span class="arithmatex">\(\tau\)</span>. We then continue with the prescribed solution itself. This last step matters in three dimensions. We construct a solution with the chosen continuation, without assuming that every weak solution with the same velocity must follow it.</p>
+<p>Taking the first film to be a fluid at rest gives a particularly simple consequence. We can bring the second flow to rest by any prescribed positive time.</p>
+<p><strong>Paper.</strong> Jiajiang Liao, Qi Lü, Yu Wang and Ping Zhang, <em>Small time global controllability of Navier-Stokes equations</em> (2026). Theorems 1.1 and 1.3 give exact tracking. Theorems 1.2 and 1.4 address approximation at a prescribed final time. The <a href="https://github.com/MrGodfrey/NavierStokesDirichletControl/blob/main/notes/AuthorGuide.md">guide to the Lean proofs</a> traces each result from its statement to the formal argument.</p></div>
+
+</article>
+
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="w-full py-10 px-6 md:px-12 border-t border-outline-variant/10">
+  <div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto gap-4">
+    <div class="text-xs uppercase tracking-widest text-slate-500 font-label">
+      ©2023-2026 Yu Wang. All rights reserved.
+    </div>
+    <div class="flex gap-8">
+      <a class="text-xs font-label uppercase tracking-widest text-slate-500 hover:text-primary transition-colors" href="mailto:yuwangmath@163.com">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    }
+  });
+});
+
+
+</script>
+
+</body>
+</html>
